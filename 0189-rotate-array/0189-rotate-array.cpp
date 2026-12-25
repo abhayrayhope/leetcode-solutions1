@@ -1,28 +1,27 @@
 class Solution {
 public:
     void rotate(vector<int>& nums, int k) {
+  int l=nums.size();
+  
+  int x=k%l;
+  if(x==0)
+  return;
+  int temp[x];
+  for(int i=0;i<x;i++)
+  {
+    temp[i]=nums[i+(l-x)];
 
-        int a[nums.size()];
-         int l=nums.size();
-         int i=0;
-         int x=k%l;
-         k=x;
-        
-        while(x>0)
-        {  int y=(l-x);
-            a[i++]=nums[y++];
-            x--;
-
-        }
-        
-   for(int j=i;j<l;j++)  
-   {
-     a[j]=nums[j-k];
-   }
-
- for(int j=0;j<l;j++)
+  }
+ 
+ for(int i=l-1;i>=x;i--)
  {
-    nums[j]=a[j];
+    nums[i]=nums[i-x];
  }
+for(int i=0;i<x;i++)
+{
+    nums[i]=temp[i];
+}
+
+
     }
 };

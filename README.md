@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3978-unique-middle-element](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3978-unique-middle-element) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -319,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3842-toggle-light-bulbs](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3842-toggle-light-bulbs) |
 ## Combinatorics
 |  |
 | ------- |

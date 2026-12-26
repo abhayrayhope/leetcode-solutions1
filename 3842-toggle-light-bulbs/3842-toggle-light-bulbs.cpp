@@ -1,28 +1,26 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
+      
+      set<int>s;
 
-       vector<int>b;
+      for( auto x : bulbs)
+      {
+          if(s.count(x))
+          {
+            s.erase(x);
+          }
+else{
 
-       map<int,int>m;
+    s.insert(x);
+}
+      
 
-       for(auto x:bulbs)
-       {
-          m[x]++;
+      }
 
-       }
 
-       for(auto x: m)
-       {
-         if(x.second%2!=0)
-         {
-            b.push_back(x.first);
-            
-         }
-
-       }
-       sort(b.begin(),b.end());
-return b;
+  vector<int>v(s.begin(),s.end());
         
+        return v;
     }
 };

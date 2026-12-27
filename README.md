@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0507-perfect-number) |
 | [0836-rectangle-overlap](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0836-rectangle-overlap) |
 | [1137-n-th-tribonacci-number](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/1137-n-th-tribonacci-number) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0204-count-primes) |
 | [0228-summary-ranges](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0349-intersection-of-two-arrays) |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0383-ransom-note) |
@@ -148,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0229-majority-element-ii](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0349-intersection-of-two-arrays) |
 | [0506-relative-ranks](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0506-relative-ranks) |
@@ -221,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0349-intersection-of-two-arrays) |
 | [2540-minimum-common-value](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/2540-minimum-common-value) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -306,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/0268-missing-number) |
 | [1386-cinema-seat-allocation](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/abhayrayhope/leetcode-solutions1/tree/master/3568-minimum-moves-to-clean-the-classroom) |
